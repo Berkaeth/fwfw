@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+viral_slides/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+viral_prompts.json
+my_viral_prompts.json
+output/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
